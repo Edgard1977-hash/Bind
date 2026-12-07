@@ -1,0 +1,6 @@
+{
+  "name": "Stars Wallet",
+  "description": "Минималистичный кошелёк Telegram Stars для мини-приложения.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
